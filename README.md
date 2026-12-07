@@ -1,5 +1,7 @@
 # BirdNET-Go
 
+**English** | [简体中文](README.zh-CN.md)
+
 <p align="center">
   <img src="doc/BirdNET-Go-logo.webp" />
 </p>
